@@ -1,0 +1,93 @@
+body {
+    background-color: #f8f9fa; /* Latar belakang abu-abu sangat muda biar gak silau */
+    color: #2c3e50; /* Teks abu-abu kebiruan gelap, lebih adem dari hitam pekat */
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+h1 {
+    color: #d32f2f; /* Merah kalem ala logo Pizza Planet */
+    font-weight: 700;
+}
+
+/* Navbar yang super bersih */
+.custom-navbar {
+    background-color: #ffffff !important;
+    border-bottom: 4px solid #8cc63f; /* Garis bawah hijau Pizza Planet */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Bayangan sangat tipis */
+}
+
+.custom-navbar .nav-link {
+    color: #495057 !important;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.custom-navbar .nav-link:hover, .custom-navbar .nav-link.active {
+    color: #0a369d !important; /* Biru saat di-hover */
+}
+
+/* Dropdown clean */
+.custom-dropdown {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.custom-dropdown .dropdown-item {
+    font-weight: 500;
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background-color: #f1f3f5;
+}
+
+/* Tabel rapi tanpa garis tebal */
+.table {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-top: 20px;
+}
+
+/* Header tabel biru elegan */
+.table-dark {
+    background-color: #0a369d !important; /* Biru Pizza Planet */
+    color: #ffffff;
+}
+
+.table-dark th {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border: none; /* Menghilangkan garis putih kasar bawaan Bootstrap */
+    padding: 15px 10px;
+}
+
+.table-hover tbody tr:hover td {
+    background-color: #f8f9fa; /* Efek highlight abu-abu muda saat kursor diarahkan */
+}
+
+td {
+    color: #333333;
+    vertical-align: middle;
+    border-color: #f1f3f5; /* Garis pembatas tabel yang sangat halus */
+}
+
+/* Tombol solid dan minimalis */
+.btn-primary {
+    background-color: #0a369d;
+    border-color: #0a369d;
+    color: #ffffff;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #082a7a;
+    border-color: #082a7a;
+}
+
+.d-none {
+    display: none !important;
+}
